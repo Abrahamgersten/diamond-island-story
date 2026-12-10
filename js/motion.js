@@ -18,6 +18,8 @@
       '<span class="hero__boat">⛵</span>';
     hero.appendChild(sea);
   }
+  // once the words are in, the mask is lifted, so that it does not cut the title's shadow
+  setTimeout(() => document.querySelectorAll(".kin").forEach((k) => k.classList.add("kin--done")), 2200);
   function watch() {
     const targets = document.querySelectorAll(".about__inner, .chapters__head, .chapter-card");
     targets.forEach((t) => t.setAttribute("data-reveal", ""));

@@ -11,6 +11,7 @@
 .hero__scroll-hint { z-index: 3; }
 .kin { display: inline-block; overflow: hidden; vertical-align: bottom; padding: 0.18em 0.04em 0.12em; margin: -0.18em -0.04em 0; }
 .kin > span { display: inline-block; }
+.kin--done { overflow: visible; }
 .section-title { position: relative; display: inline-block; z-index: 0; }
 .section-title::after { content: ""; position: absolute; inset-inline: -0.15em; bottom: 0.06em; height: 0.34em; z-index: -1; border-radius: 0.2em;
   background: rgba(234, 176, 74, 0.38); transform-origin: right center; }
