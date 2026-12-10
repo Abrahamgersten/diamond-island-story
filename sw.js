@@ -1,10 +1,12 @@
-const SHELL_CACHE = "diamond-island-shell-v5";
+const SHELL_CACHE = "diamond-island-shell-v6";
 const MEDIA_CACHE = "diamond-island-media-v3";
 
 const SHELL_ASSETS = [
   "./",
   "./index.html",
   "./css/style.css",
+  "./css/motion.css",
+  "./js/motion.js",
   "./js/app.js",
   "./manifest.json",
   "./icons/icon-192.png",
