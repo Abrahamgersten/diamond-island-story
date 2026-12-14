@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L'Île aux Diamants - Une histoire à épisodes</title>
+<meta name="description" content="L'Île aux Diamants : une histoire d'aventure à épisodes pour les enfants de l'école primaire. Un récit raconté, de belles illustrations et de la musique, chapitre après chapitre.">
+<meta name="theme-color" content="#0b4f5c">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="../icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../icons/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="alternate" hreflang="he" href="../index.html">
+<link rel="alternate" hreflang="en" href="../en/index.html">
+<link rel="alternate" hreflang="fr" href="./index.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Heebo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/motion.css">
+</head>
+<body>
+
+<div id="install-banner" class="install-banner" hidden>
+  <div class="install-banner__icon">
+    <img src="../icons/icon-192.png" alt="" width="44" height="44">
+  </div>
+  <div class="install-banner__text">
+    <strong id="install-banner-title">Installer l'application</strong>
+    <span id="install-banner-sub">Écoutez l'histoire même sans connexion, directement depuis votre écran d'accueil</span>
+  </div>
+  <button id="install-banner-action" class="install-banner__btn" type="button">Installer</button>
+  <button id="install-banner-close" class="install-banner__close" type="button" aria-label="Fermer">✕</button>
+</div>
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a href="#top" class="brand">
+      <span class="brand__diamond" aria-hidden="true">◆</span>
+      <span class="brand__name">L'Île aux Diamants</span>
+    </a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="#about">L'histoire</a>
+      <a href="#chapters">Chapitres</a>
+      <a href="../index.html" class="lang-switch">עברית</a>
+      <a href="../en/index.html" class="lang-switch">English</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__sparkles" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Une histoire à épisodes pour les enfants</p>
+      <h1 class="hero__title">L'Île aux Diamants</h1>
+      <p class="hero__subtitle">Des chapitres pleins d'aventure et de magie, à écouter et à regarder, un chapitre à la fois</p>
+      <div class="hero__cta-row">
+        <a href="#chapters" class="btn btn--primary">Commencer à écouter 🎧</a>
+        <a href="#about" class="btn btn--ghost">De quoi parle l'histoire ?</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about__inner">
+      <span class="section-eyebrow">L'histoire</span>
+      <h2 class="section-title">Quelques mots sur L'Île aux Diamants</h2>
+      <p class="about__text">
+        « L'Île aux Diamants » est une histoire d'aventure écrite spécialement pour les enfants de l'école primaire.
+        C'est l'histoire de Moché, un papa qui a bien du mal à nourrir sa famille, et qui part pour un voyage surprenant
+        vers une île lointaine et scintillante. En chemin, il apprend une leçon importante sur ce qui compte vraiment dans la vie.
+      </p>
+      <p class="about__text">
+        Les douze chapitres sont prêts, l'un après l'autre, comme Moché lui-même les a vécus, pas à pas,
+        avec un récit entièrement raconté en français.
+      </p>
+    </div>
+  </section>
+
+  <section class="chapters" id="chapters">
+    <div class="chapters__head">
+      <span class="section-eyebrow">Prêts à lever l'ancre ?</span>
+      <h2 class="section-title">Les chapitres</h2>
+      <p class="chapters__hint">Touchez le lecteur pour écouter chaque chapitre, et touchez l'image pour l'agrandir</p>
+    </div>
+    <div id="chapters-list" class="chapters__list"><!-- injected by js/app.js --></div>
+    <p class="chapters__more">Cette histoire existe aussi en <a href="../index.html">hébreu</a> et en <a href="../en/index.html">anglais</a> 💎</p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="brand__diamond" aria-hidden="true">◆</span>
+      <span>L'Île aux Diamants</span>
+    </div>
+    <p class="site-footer__note">Une histoire et une musique originales. Ça vous a plu ? Partagez cette histoire avec d'autres enfants qui aiment l'aventure 💎</p>
+  </div>
+</footer>
+
+<div id="lightbox" class="lightbox" hidden>
+  <button id="lightbox-close" class="lightbox__close" type="button" aria-label="Fermer">✕</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<button id="music-toggle" class="music-toggle" type="button" aria-pressed="false">
+  <span class="music-toggle__icon">🎵</span>
+  <span class="music-toggle__label">Musique de fond</span>
+</button>
+<audio id="background-music" src="../assets/audio/background-music.mp3" loop preload="none"></audio>
+
+<script src="js/app.js" defer></script>
+<script src="../js/motion.js" defer></script>
+</body>
+</html>

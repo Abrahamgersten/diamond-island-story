@@ -1,4 +1,4 @@
-const SHELL_CACHE = "diamond-island-shell-v6";
+const SHELL_CACHE = "diamond-island-shell-v7";
 const MEDIA_CACHE = "diamond-island-media-v3";
 
 const SHELL_ASSETS = [
@@ -14,6 +14,9 @@ const SHELL_ASSETS = [
   "./en/index.html",
   "./en/js/app.js",
   "./en/manifest.json",
+  "./fr/index.html",
+  "./fr/js/app.js",
+  "./fr/manifest.json",
 ];
 
 self.addEventListener("install", (event) => {
